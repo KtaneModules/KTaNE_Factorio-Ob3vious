@@ -1,0 +1,708 @@
+fileFormatVersion: 2
+guid: 35c1c878dfea9eb45971ed13ea2612d1
+ModelImporter:
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: +
+    100002: antenna
+    100004: arm
+    100006: assembler
+    100008: Base Ring
+    100010: Bottom Cover
+    100012: Button
+    100014: Circuit Speaker
+    100016: claw-a
+    100018: claw-b
+    100020: Clock
+    100022: cog
+    100024: cog-a
+    100026: cog-c
+    100028: cog-d
+    100030: cog-d.002
+    100032: cog-d.003
+    100034: cog-d.004
+    100036: cog-d.005
+    100038: Component_PuzzleBackground
+    100040: contraption
+    100042: conveyor-bars-stripe
+    100044: conveyor-bars-stripe-high
+    100046: conveyor-bars-stripe-high-slope
+    100048: copper-wire
+    100050: Cover Details
+    100052: Dial
+    100054: DisplayCase
+    100056: DisplayScreen
+    100058: Elbow Joint Cap
+    100060: Elbow Joint Housing
+    100062: element-a
+    100064: element-a.001
+    100066: element-b
+    100068: element-b.001
+    100070: element-c
+    100072: element-c.001
+    100074: element-d
+    100076: element-d.001
+    100078: element-e
+    100080: element-e.001
+    100082: element-f
+    100084: element-f.001
+    100086: //RootNode
+    100088: Forearm
+    100090: frame
+    100092: glass
+    100094: glass.001
+    100096: glass.037
+    100098: glass.038
+    100100: glass.039
+    100102: handle
+    100104: Hinge Plate
+    100106: hologram-projector
+    100108: hopper-square
+    100110: Inner Dial Face
+    100112: insulated-wire
+    100114: iron-ingot
+    100116: iron-ingot.001
+    100118: Junk
+    100120: key
+    100122: key.001
+    100124: key.002
+    100126: key.003
+    100128: Key_BL
+    100130: Key_BR
+    100132: Key_TL
+    100134: Key_TR
+    100136: Keypad
+    100138: led
+    100140: led-matrix
+    100142: led.001
+    100144: led.002
+    100146: led.003
+    100148: Left Finger Mount
+    100150: Left Gripper Finger
+    100152: Left Gripping Pad
+    100154: lever-single
+    100156: LightBulb
+    100158: machine
+    100160: Microchip
+    100162: mirror
+    100164: piston-square
+    100166: plank
+    100168: plank.001
+    100170: Right Finger Mount
+    100172: Right Gripper Finger
+    100174: Right Gripping Pad
+    100176: Robot Arm
+    100178: Robot Base Foot
+    100180: robot-arm-a
+    100182: robot-arm-b
+    100184: rock-d
+    100186: Rotary Selector
+    100188: Rotating Base
+    100190: Selector Pointer
+    100192: Servo
+    100194: shape
+    100196: Shoulder Joint Cap
+    100198: Shoulder Joint Housing
+    100200: simon-key
+    100202: simon-key-bottom
+    100204: simon-key-left
+    100206: simon-key-right
+    100208: simon-key-top
+    100210: simon-pad
+    100212: Speaker Grille
+    100214: structure-short
+    100216: Tool Flange
+    100218: top
+    100220: Top Cover
+    100222: touch-screen
+    100224: Upper Arm
+    100226: Wire Coil
+    100228: Wrist Extension
+    100230: Wrist Joint Cap
+    100232: Wrist Joint Housing
+    400000: +
+    400002: antenna
+    400004: arm
+    400006: assembler
+    400008: Base Ring
+    400010: Bottom Cover
+    400012: Button
+    400014: Circuit Speaker
+    400016: claw-a
+    400018: claw-b
+    400020: Clock
+    400022: cog
+    400024: cog-a
+    400026: cog-c
+    400028: cog-d
+    400030: cog-d.002
+    400032: cog-d.003
+    400034: cog-d.004
+    400036: cog-d.005
+    400038: Component_PuzzleBackground
+    400040: contraption
+    400042: conveyor-bars-stripe
+    400044: conveyor-bars-stripe-high
+    400046: conveyor-bars-stripe-high-slope
+    400048: copper-wire
+    400050: Cover Details
+    400052: Dial
+    400054: DisplayCase
+    400056: DisplayScreen
+    400058: Elbow Joint Cap
+    400060: Elbow Joint Housing
+    400062: element-a
+    400064: element-a.001
+    400066: element-b
+    400068: element-b.001
+    400070: element-c
+    400072: element-c.001
+    400074: element-d
+    400076: element-d.001
+    400078: element-e
+    400080: element-e.001
+    400082: element-f
+    400084: element-f.001
+    400086: //RootNode
+    400088: Forearm
+    400090: frame
+    400092: glass
+    400094: glass.001
+    400096: glass.037
+    400098: glass.038
+    400100: glass.039
+    400102: handle
+    400104: Hinge Plate
+    400106: hologram-projector
+    400108: hopper-square
+    400110: Inner Dial Face
+    400112: insulated-wire
+    400114: iron-ingot
+    400116: iron-ingot.001
+    400118: Junk
+    400120: key
+    400122: key.001
+    400124: key.002
+    400126: key.003
+    400128: Key_BL
+    400130: Key_BR
+    400132: Key_TL
+    400134: Key_TR
+    400136: Keypad
+    400138: led
+    400140: led-matrix
+    400142: led.001
+    400144: led.002
+    400146: led.003
+    400148: Left Finger Mount
+    400150: Left Gripper Finger
+    400152: Left Gripping Pad
+    400154: lever-single
+    400156: LightBulb
+    400158: machine
+    400160: Microchip
+    400162: mirror
+    400164: piston-square
+    400166: plank
+    400168: plank.001
+    400170: Right Finger Mount
+    400172: Right Gripper Finger
+    400174: Right Gripping Pad
+    400176: Robot Arm
+    400178: Robot Base Foot
+    400180: robot-arm-a
+    400182: robot-arm-b
+    400184: rock-d
+    400186: Rotary Selector
+    400188: Rotating Base
+    400190: Selector Pointer
+    400192: Servo
+    400194: shape
+    400196: Shoulder Joint Cap
+    400198: Shoulder Joint Housing
+    400200: simon-key
+    400202: simon-key-bottom
+    400204: simon-key-left
+    400206: simon-key-right
+    400208: simon-key-top
+    400210: simon-pad
+    400212: Speaker Grille
+    400214: structure-short
+    400216: Tool Flange
+    400218: top
+    400220: Top Cover
+    400222: touch-screen
+    400224: Upper Arm
+    400226: Wire Coil
+    400228: Wrist Extension
+    400230: Wrist Joint Cap
+    400232: Wrist Joint Housing
+    2100000: Component_Keypad_mat.001
+    2100002: Metal Pins
+    2100004: Black Plastic
+    2100006: Speaker Top
+    2100008: Polarity Marking
+    2100010: Warm Cream Clock Face
+    2100012: Clock Frame
+    2100014: Golden Details
+    2100016: Dark Clock Hands
+    2100018: Black Clock
+    2100020: Component_PuzzleBack_mat
+    2100022: colormap.057
+    2100024: No Name
+    2100026: Industrial Steel
+    2100028: Dark Steel
+    2100030: Polished Metal
+    2100032: Component_Keypad_mat
+    2100034: Glass
+    2100036: Base Contact
+    2100038: Glowing Filament
+    2100040: Metal Pins.001
+    2100042: Chip Dark Blue
+    2100044: Neon Cyan
+    2100046: Deep Electric Blue
+    2100048: Circuit Highlights
+    2100050: Industrial Yellow
+    2100052: Brushed Steel
+    2100054: Dark Mechanical Metal
+    2100056: Rubber
+    2100058: Dark Plastic
+    2100060: Servo Blue
+    2100062: Metal
+    2100064: Servo Horn
+    2100066: Antenna Metal
+    2100068: Dark Plastic.001
+    2100070: Brushed Steel.001
+    2100072: Base Black
+    2300000: +
+    2300002: antenna
+    2300004: arm
+    2300006: assembler
+    2300008: Base Ring
+    2300010: Bottom Cover
+    2300012: Button
+    2300014: Circuit Speaker
+    2300016: claw-a
+    2300018: claw-b
+    2300020: Clock
+    2300022: cog
+    2300024: cog-a
+    2300026: cog-c
+    2300028: cog-d
+    2300030: cog-d.002
+    2300032: cog-d.003
+    2300034: cog-d.004
+    2300036: cog-d.005
+    2300038: Component_PuzzleBackground
+    2300040: contraption
+    2300042: conveyor-bars-stripe
+    2300044: conveyor-bars-stripe-high
+    2300046: conveyor-bars-stripe-high-slope
+    2300048: copper-wire
+    2300050: Cover Details
+    2300052: Dial
+    2300054: DisplayCase
+    2300056: DisplayScreen
+    2300058: Elbow Joint Cap
+    2300060: Elbow Joint Housing
+    2300062: element-a
+    2300064: element-a.001
+    2300066: element-b
+    2300068: element-b.001
+    2300070: element-c
+    2300072: element-c.001
+    2300074: element-d
+    2300076: element-d.001
+    2300078: element-e
+    2300080: element-e.001
+    2300082: element-f
+    2300084: element-f.001
+    2300086: Forearm
+    2300088: frame
+    2300090: glass
+    2300092: glass.001
+    2300094: glass.037
+    2300096: glass.038
+    2300098: glass.039
+    2300100: handle
+    2300102: Hinge Plate
+    2300104: hologram-projector
+    2300106: hopper-square
+    2300108: Inner Dial Face
+    2300110: insulated-wire
+    2300112: iron-ingot
+    2300114: iron-ingot.001
+    2300116: Junk
+    2300118: key
+    2300120: key.001
+    2300122: key.002
+    2300124: key.003
+    2300126: led
+    2300128: led-matrix
+    2300130: led.001
+    2300132: led.002
+    2300134: led.003
+    2300136: Left Finger Mount
+    2300138: Left Gripper Finger
+    2300140: Left Gripping Pad
+    2300142: lever-single
+    2300144: LightBulb
+    2300146: machine
+    2300148: Microchip
+    2300150: mirror
+    2300152: piston-square
+    2300154: plank
+    2300156: plank.001
+    2300158: Right Finger Mount
+    2300160: Right Gripper Finger
+    2300162: Right Gripping Pad
+    2300164: Robot Arm
+    2300166: Robot Base Foot
+    2300168: robot-arm-a
+    2300170: robot-arm-b
+    2300172: rock-d
+    2300174: Rotary Selector
+    2300176: Rotating Base
+    2300178: Selector Pointer
+    2300180: Servo
+    2300182: shape
+    2300184: Shoulder Joint Cap
+    2300186: Shoulder Joint Housing
+    2300188: simon-key
+    2300190: simon-key-bottom
+    2300192: simon-key-left
+    2300194: simon-key-right
+    2300196: simon-key-top
+    2300198: simon-pad
+    2300200: Speaker Grille
+    2300202: structure-short
+    2300204: Tool Flange
+    2300206: top
+    2300208: Top Cover
+    2300210: touch-screen
+    2300212: Upper Arm
+    2300214: Wire Coil
+    2300216: Wrist Extension
+    2300218: Wrist Joint Cap
+    2300220: Wrist Joint Housing
+    3300000: +
+    3300002: antenna
+    3300004: arm
+    3300006: assembler
+    3300008: Base Ring
+    3300010: Bottom Cover
+    3300012: Button
+    3300014: Circuit Speaker
+    3300016: claw-a
+    3300018: claw-b
+    3300020: Clock
+    3300022: cog
+    3300024: cog-a
+    3300026: cog-c
+    3300028: cog-d
+    3300030: cog-d.002
+    3300032: cog-d.003
+    3300034: cog-d.004
+    3300036: cog-d.005
+    3300038: Component_PuzzleBackground
+    3300040: contraption
+    3300042: conveyor-bars-stripe
+    3300044: conveyor-bars-stripe-high
+    3300046: conveyor-bars-stripe-high-slope
+    3300048: copper-wire
+    3300050: Cover Details
+    3300052: Dial
+    3300054: DisplayCase
+    3300056: DisplayScreen
+    3300058: Elbow Joint Cap
+    3300060: Elbow Joint Housing
+    3300062: element-a
+    3300064: element-a.001
+    3300066: element-b
+    3300068: element-b.001
+    3300070: element-c
+    3300072: element-c.001
+    3300074: element-d
+    3300076: element-d.001
+    3300078: element-e
+    3300080: element-e.001
+    3300082: element-f
+    3300084: element-f.001
+    3300086: Forearm
+    3300088: frame
+    3300090: glass
+    3300092: glass.001
+    3300094: glass.037
+    3300096: glass.038
+    3300098: glass.039
+    3300100: handle
+    3300102: Hinge Plate
+    3300104: hologram-projector
+    3300106: hopper-square
+    3300108: Inner Dial Face
+    3300110: insulated-wire
+    3300112: iron-ingot
+    3300114: iron-ingot.001
+    3300116: Junk
+    3300118: key
+    3300120: key.001
+    3300122: key.002
+    3300124: key.003
+    3300126: led
+    3300128: led-matrix
+    3300130: led.001
+    3300132: led.002
+    3300134: led.003
+    3300136: Left Finger Mount
+    3300138: Left Gripper Finger
+    3300140: Left Gripping Pad
+    3300142: lever-single
+    3300144: LightBulb
+    3300146: machine
+    3300148: Microchip
+    3300150: mirror
+    3300152: piston-square
+    3300154: plank
+    3300156: plank.001
+    3300158: Right Finger Mount
+    3300160: Right Gripper Finger
+    3300162: Right Gripping Pad
+    3300164: Robot Arm
+    3300166: Robot Base Foot
+    3300168: robot-arm-a
+    3300170: robot-arm-b
+    3300172: rock-d
+    3300174: Rotary Selector
+    3300176: Rotating Base
+    3300178: Selector Pointer
+    3300180: Servo
+    3300182: shape
+    3300184: Shoulder Joint Cap
+    3300186: Shoulder Joint Housing
+    3300188: simon-key
+    3300190: simon-key-bottom
+    3300192: simon-key-left
+    3300194: simon-key-right
+    3300196: simon-key-top
+    3300198: simon-pad
+    3300200: Speaker Grille
+    3300202: structure-short
+    3300204: Tool Flange
+    3300206: top
+    3300208: Top Cover
+    3300210: touch-screen
+    3300212: Upper Arm
+    3300214: Wire Coil
+    3300216: Wrist Extension
+    3300218: Wrist Joint Cap
+    3300220: Wrist Joint Housing
+    4300000: Button
+    4300002: Circuit Speaker
+    4300004: +
+    4300006: Clock
+    4300008: Component_PuzzleBackground
+    4300010: Dial
+    4300012: Inner Dial Face
+    4300014: Rotary Selector
+    4300016: Selector Pointer
+    4300018: DisplayScreen
+    4300020: DisplayCase
+    4300022: Hinge Plate
+    4300024: Junk
+    4300026: cog
+    4300028: iron-ingot.001
+    4300030: plank.001
+    4300032: key.003
+    4300034: key.002
+    4300036: key
+    4300038: key.001
+    4300040: LightBulb
+    4300042: Microchip
+    4300044: Robot Arm
+    4300046: Base Ring
+    4300048: Elbow Joint Cap
+    4300050: Elbow Joint Housing
+    4300052: Forearm
+    4300054: Left Finger Mount
+    4300056: Left Gripper Finger
+    4300058: Left Gripping Pad
+    4300060: Right Finger Mount
+    4300062: Right Gripper Finger
+    4300064: Right Gripping Pad
+    4300066: Robot Base Foot
+    4300068: Rotating Base
+    4300070: Shoulder Joint Cap
+    4300072: Shoulder Joint Housing
+    4300074: Tool Flange
+    4300076: Upper Arm
+    4300078: Wrist Extension
+    4300080: Wrist Joint Cap
+    4300082: Wrist Joint Housing
+    4300084: Servo
+    4300086: Bottom Cover
+    4300088: Cover Details
+    4300090: Top Cover
+    4300092: Speaker Grille
+    4300094: Wire Coil
+    4300096: antenna
+    4300098: assembler
+    4300100: led.001
+    4300102: glass.037
+    4300104: led.002
+    4300106: glass.038
+    4300108: led.003
+    4300110: glass.039
+    4300112: cog-a
+    4300114: cog-c
+    4300116: cog-d
+    4300118: contraption
+    4300120: cog-d.002
+    4300122: cog-d.003
+    4300124: cog-d.004
+    4300126: cog-d.005
+    4300128: conveyor-bars-stripe
+    4300130: conveyor-bars-stripe-high
+    4300132: conveyor-bars-stripe-high-slope
+    4300134: copper-wire
+    4300136: frame
+    4300138: hologram-projector
+    4300140: hopper-square
+    4300142: insulated-wire
+    4300144: iron-ingot
+    4300146: led
+    4300148: glass
+    4300150: led-matrix
+    4300152: glass.001
+    4300154: lever-single
+    4300156: handle
+    4300158: machine
+    4300160: mirror
+    4300162: piston-square
+    4300164: arm
+    4300166: top
+    4300168: plank
+    4300170: robot-arm-a
+    4300172: element-a.001
+    4300174: element-b.001
+    4300176: element-c.001
+    4300178: element-d.001
+    4300180: element-e.001
+    4300182: element-f.001
+    4300184: claw-a
+    4300186: claw-b
+    4300188: robot-arm-b
+    4300190: element-a
+    4300192: element-b
+    4300194: element-c
+    4300196: element-d
+    4300198: element-e
+    4300200: element-f
+    4300202: rock-d
+    4300204: shape
+    4300206: simon-key
+    4300208: simon-pad
+    4300210: simon-key-bottom
+    4300212: simon-key-left
+    4300214: simon-key-right
+    4300216: simon-key-top
+    4300218: structure-short
+    4300220: touch-screen
+    7400000: arm|toggle
+    7400002: arm|toggle-off
+    7400004: arm|toggle-off.001
+    7400006: arm|toggle-off.002
+    7400008: arm|toggle-on
+    7400010: arm|toggle-on.001
+    7400012: arm|toggle-on.002
+    7400014: arm|toggle.001
+    7400016: arm|toggle.002
+    7400018: top|toggle
+    7400020: top|toggle-off
+    7400022: top|toggle-off.001
+    7400024: top|toggle-off.002
+    7400026: top|toggle-on
+    7400028: top|toggle-on.001
+    7400030: top|toggle-on.002
+    7400032: top|toggle.001
+    7400034: top|toggle.002
+    9500000: //RootNode
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
