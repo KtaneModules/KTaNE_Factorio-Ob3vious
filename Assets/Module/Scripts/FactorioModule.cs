@@ -203,6 +203,8 @@ public class FactorioModule : MonoBehaviour
             case 3:
             case 4:
             case 5:
+                _hotbarState = index;
+                break;
             case 6:
                 if (FetchAccessibleFieldButtons(index).Any())
                     _hotbarState = index;
@@ -357,8 +359,7 @@ public class FactorioModule : MonoBehaviour
                 _factory.Remove(_factory.Get(new int[] { x, y }));
                 break;
         }
-        if (FetchAccessibleFieldButtons(7).Count == 0)
-            _hotbarState = -1;
+
         UpdateSelectables();
     }
 

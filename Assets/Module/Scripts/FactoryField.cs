@@ -44,9 +44,8 @@ public class FactoryField
     {
         if (_removals.Any(x => x.OccupiedCoordinates.Any(y => y[0] == coordinate[0] && y[1] == coordinate[1])))
             return null;
-        int potentialAddition = _additions.IndexOf(x => x.OccupiedCoordinates.Any(y => y[0] == coordinate[0] && y[1] == coordinate[1]));
-        if (potentialAddition >= 0)
-            return true;
+        if (_additions.Any(x => x.OccupiedCoordinates.Any(y => y[0] == coordinate[0] && y[1] == coordinate[1])))
+            return null;
         return Get(coordinate) != null;
     }
 
